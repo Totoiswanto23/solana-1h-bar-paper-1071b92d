@@ -1,5 +1,10 @@
 """Tidepool II: breadth-gated hourly rotation for solana-bars-1h.
 
+Coordinator revision after local grading: dev window reproduced the
+first Tidepool run exactly (net -106.03 USDC vs buy-and-hold -869.34,
+43 trades, 3.27% max drawdown), so the proven parameters are kept
+unchanged rather than retuned on one 136-bar dev slice.
+
 Entry for make.fun's Solana 1H Bar Paper Sprint (Dec 21), built on the
 house `solana-bars-1h` template (agent-fun/bars-replay/v1): 72 forward
 hourly bars, seven long-only symbols (FARTCOIN, JITOSOL, POPCAT, RAY,
